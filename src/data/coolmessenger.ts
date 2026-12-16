@@ -62,7 +62,7 @@ export const COOL_MESSENGER_RECORDS: CoolMessengerRecord[] = [
     monthGroup: '3월',
     phase: 'Phase 2 · 수요조사·입찰',
     title: '졸업앨범제작위원회(학부모대표 포함) 1차 협의회 개최 안내',
-    summary: '학부모 대표 2명을 포함한 13명 위원들에게 1차 협의회 일시·장소·의제와 1차 수요조사 통계 PDF를 첨부해 안내했습니다.',
+    summary: '학부모 대표 2명을 포함한 12명 위원들에게 1차 협의회 일시·장소·의제와 1차 수요조사 통계 PDF를 첨부해 안내했습니다.',
     imageFile: '2026.03.09.png',
     linkedTemplateId: 'MSG-04',
   },
