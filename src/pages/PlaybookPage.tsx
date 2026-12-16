@@ -15,11 +15,11 @@ interface PlaybookPageProps {
 
 const BUS_GUIDE_SLIDES: LightboxSlide[] = [
   {
-    src: './previews/outdoor_bus_shooting_guide.png',
+    src: './previews/outdoor_bus_shooting_guide.webp',
     title: '9-1반부터 5반까지 자유복 야외촬영 버스 진행 안내 (2026 예시)',
     subtitle: '깐빈 공원 자유복 단체·조별(그룹) 촬영 당일 · 버스 냉방 대기 ↔ 조별 순환 촬영 · 카톡 다음 반 정문 앞 대기 콜',
-    downloadHref: './previews/outdoor_bus_shooting_guide.png',
-    downloadName: '야외촬영_버스운영_진행안내_예시.png',
+    downloadHref: './previews/outdoor_bus_shooting_guide.webp',
+    downloadName: '야외촬영_버스운영_진행안내_예시.webp',
   },
 ];
 
@@ -157,8 +157,8 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
                         <ZoomIn className="w-4 h-4" /> 크게 보기
                       </button>
                       <a
-                        href="./previews/outdoor_bus_shooting_guide.png"
-                        download="야외촬영_버스운영_진행안내_예시.png"
+                        href="./previews/outdoor_bus_shooting_guide.webp"
+                        download="야외촬영_버스운영_진행안내_예시.webp"
                         className="btn-apple-blue px-3.5 py-2 text-[13px] font-semibold inline-flex items-center gap-1.5"
                       >
                         <Download className="w-4 h-4" /> 예시 이미지 받기
@@ -173,7 +173,7 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
                     aria-label="야외촬영 버스 진행 안내 이미지 크게 보기"
                   >
                     <img
-                      src="./previews/outdoor_bus_shooting_guide.png"
+                      src="./previews/outdoor_bus_shooting_guide.webp"
                       alt="9-1반부터 5반까지 사진 촬영 진행 안내 (버스 대기 및 카톡 다음 반 안내)"
                       className="w-full h-auto block transition-transform duration-300 group-hover:scale-[1.01]"
                     />

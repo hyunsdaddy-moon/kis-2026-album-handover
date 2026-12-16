@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ExternalLink, Copy, Check, AlertTriangle } from 'lucide-react';
 import { COLLAB_LINKS, type LinkGroup } from '../data/tools';
 
 interface ToolsPageProps {
   onCopy: (text: string, label: string) => void;
+  focusId?: string;
 }
 
 const LINK_GROUPS: LinkGroup[] = [
@@ -24,9 +25,18 @@ const GROUP_BADGE: Record<LinkGroup, string> = {
   '학교 공식': 'bg-black/[0.06] text-[#1D1D1F]',
 };
 
-export const ToolsPage: React.FC<ToolsPageProps> = ({ onCopy }) => {
+export const ToolsPage: React.FC<ToolsPageProps> = ({ onCopy, focusId }) => {
   const [linkGroupFilter, setLinkGroupFilter] = useState<LinkGroup | '전체'>('전체');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!focusId) return;
+    setLinkGroupFilter('전체');
+    const t = setTimeout(() => {
+      document.getElementById(focusId)?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }, 80);
+    return () => clearTimeout(t);
+  }, [focusId]);
 
   const handleCopy = (key: string, text: string, label: string) => {
     onCopy(text, label);
@@ -76,7 +86,13 @@ export const ToolsPage: React.FC<ToolsPageProps> = ({ onCopy }) => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {visibleLinks.map((item) => (
-            <article key={item.id} className="apple-card apple-card-hover p-5 flex flex-col justify-between gap-4">
+            <article
+              key={item.id}
+              id={item.id}
+              className={`apple-card apple-card-hover p-5 flex flex-col justify-between gap-4 scroll-mt-16 ${
+                focusId === item.id ? 'ring-2 ring-[#0071E3]' : ''
+              }`}
+            >
               <div className="space-y-2">
                 <div className="flex items-center justify-between gap-2">
                   <span className={`text-[11.5px] font-bold px-2.5 py-0.5 rounded-full ${GROUP_BADGE[item.group]}`}>

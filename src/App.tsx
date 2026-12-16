@@ -78,7 +78,9 @@ export const App: React.FC = () => {
     if (window.location.hash !== targetHash) {
       window.location.hash = targetHash;
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (!detail) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   }, []);
 
   return (
@@ -97,10 +99,10 @@ export const App: React.FC = () => {
         {route === 'templates' && (
           <TemplatesPage key={routeDetail ?? 'default'} initialCategory={routeDetail} onNavigate={navigate} />
         )}
-        {route === 'messages' && <MessagesPage onCopy={handleCopy} />}
-        {route === 'tools' && <ToolsPage onCopy={handleCopy} />}
+        {route === 'messages' && <MessagesPage onCopy={handleCopy} focusId={routeDetail} />}
+        {route === 'tools' && <ToolsPage onCopy={handleCopy} focusId={routeDetail} />}
         {route === 'backup' && <BackupPage onCopy={handleCopy} />}
-        {route === 'faq' && <FaqPage />}
+        {route === 'faq' && <FaqPage focusId={routeDetail} />}
       </main>
 
       <footer className="border-t border-black/8 bg-[#F5F5F7] py-8 mt-8 no-print">

@@ -212,8 +212,8 @@ export const DOCUMENT_BUNDLES: DocumentBundle[] = [
     visualExample: {
       eyebrow: '깐빈 공원 자유복 그룹 사진 · 야외촬영 당일 예시',
       title: '9-1반부터 5반까지 자유복 야외촬영 버스 진행 안내도',
-      imageSrc: './previews/outdoor_bus_shooting_guide.png',
-      downloadName: '야외촬영_버스운영_진행안내_예시.png',
+      imageSrc: './previews/outdoor_bus_shooting_guide.webp',
+      downloadName: '야외촬영_버스운영_진행안내_예시.webp',
       summary:
         '깐빈 공원으로 자유복 단체·조별(그룹) 사진을 찍으러 갈 때(5월 12일 · 반당 30분), 행정실 버스를 미리 대절해 냉방 대기와 카톡 콜로 빠르고 질서 있게 진행한 실제 안내 이미지입니다.',
       bullets: [

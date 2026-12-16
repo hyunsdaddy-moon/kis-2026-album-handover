@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { Download, ChevronDown, ChevronUp, ShieldCheck, ZoomIn, Layers, BookOpen, Bus, FileSpreadsheet } from 'lucide-react';
 import {
   DOCUMENT_BUNDLES,
@@ -49,6 +49,25 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
   const [showRegister, setShowRegister] = useState(true);
   const [lightboxSlides, setLightboxSlides] = useState<LightboxSlide[]>([]);
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+
+  const focusedBundleId = useMemo(() => {
+    if (!initialCategory || CATEGORIES.includes(initialCategory as TemplateCategory)) return null;
+    if (DOCUMENT_BUNDLES.some((b) => b.id === initialCategory)) return initialCategory;
+    const tplMatch = TEMPLATE_FILES.find((f) => f.id === initialCategory);
+    if (tplMatch) return tplMatch.bundleId;
+    const regMatch = [...OFFICIAL_DRAFT_REGISTER, ...OFFICIAL_NEWSLETTER_REGISTER].find(
+      (r) => r.regNo === initialCategory
+    );
+    return regMatch ? regMatch.bundleId : null;
+  }, [initialCategory]);
+
+  useEffect(() => {
+    if (!focusedBundleId) return;
+    const t = setTimeout(() => {
+      document.getElementById(focusedBundleId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+    return () => clearTimeout(t);
+  }, [focusedBundleId]);
 
   const jumpToBundle = (bundleId: string) => {
     setCategory('전체');
@@ -251,7 +270,13 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
         {visibleBundles.map((bundle) => {
           const files = TEMPLATE_FILES.filter((f) => f.bundleId === bundle.id);
           return (
-            <section key={bundle.id} id={bundle.id} className="apple-card p-6 sm:p-7 space-y-5">
+            <section
+              key={bundle.id}
+              id={bundle.id}
+              className={`apple-card p-6 sm:p-7 space-y-5 scroll-mt-16 ${
+                focusedBundleId === bundle.id ? 'ring-2 ring-[#0071E3]' : ''
+              }`}
+            >
               <div className="pb-4 border-b border-black/6 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                 <div>
                   <div className="flex flex-wrap items-center gap-2 mb-1.5">

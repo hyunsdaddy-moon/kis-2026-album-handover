@@ -65,6 +65,14 @@ export const RoadmapPage: React.FC<RoadmapPageProps> = ({ onNavigate, onCopy, fo
   const dialogRef = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
+    if (!focusPhaseId) return;
+    const t = setTimeout(() => {
+      document.getElementById(focusPhaseId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+    return () => clearTimeout(t);
+  }, [focusPhaseId]);
+
+  useEffect(() => {
     const dialog = dialogRef.current;
     if (!dialog) return;
     if (popup) {

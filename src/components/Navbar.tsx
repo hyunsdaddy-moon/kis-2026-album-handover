@@ -11,10 +11,10 @@ interface NavbarProps {
 
 const NAV_ITEMS: { key: RouteKey; label: string }[] = [
   { key: 'home', label: '홈' },
-  { key: 'roadmap', label: '2026 진행 과정' },
+  { key: 'roadmap', label: '진행 과정' },
   { key: 'playbook', label: '실무 가이드' },
   { key: 'templates', label: '기안·서식' },
-  { key: 'messages', label: '쿨메신저 기록' },
+  { key: 'messages', label: '쿨메신저' },
   { key: 'tools', label: '협업 링크' },
   { key: 'backup', label: '앨범 백업' },
   { key: 'faq', label: 'FAQ·협업맵' },
@@ -54,7 +54,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <span>KIS 앨범 인수인계</span>
           </button>
 
-          <nav aria-label="주 메뉴" className="hidden lg:flex items-center gap-1">
+          <nav aria-label="주 메뉴" className="hidden lg:flex items-center gap-0.5">
             {NAV_ITEMS.map((item) => {
               const active = current === item.key;
               return (
@@ -63,7 +63,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   type="button"
                   onClick={() => onNavigate(item.key)}
                   aria-current={active ? 'page' : undefined}
-                  className={`px-3 py-1.5 rounded-full text-[13px] transition-colors ${
+                  className={`px-2.5 py-1.5 rounded-full text-[13px] shrink-0 transition-colors ${
                     active
                       ? 'bg-[#1D1D1F] text-white font-semibold'
                       : 'text-[#1D1D1F]/80 hover:text-[#1D1D1F] hover:bg-black/5 font-medium'

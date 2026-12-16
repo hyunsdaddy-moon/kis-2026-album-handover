@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { ZoomIn, Copy, Check, Calendar } from 'lucide-react';
 import { COOL_MESSENGER_RECORDS } from '../data/coolmessenger';
 import { MESSAGE_TEMPLATES } from '../data/messages';
@@ -6,14 +6,24 @@ import { ImageLightbox, type LightboxSlide } from '../components/ImageLightbox';
 
 interface MessagesPageProps {
   onCopy: (text: string, label: string) => void;
+  focusId?: string;
 }
 
 const MONTH_FILTERS = ['전체', '전년 12월', '1월', '3월', '4월', '5월', '9월', '11월'];
 
-export const MessagesPage: React.FC<MessagesPageProps> = ({ onCopy }) => {
+export const MessagesPage: React.FC<MessagesPageProps> = ({ onCopy, focusId }) => {
   const [monthFilter, setMonthFilter] = useState('전체');
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!focusId) return;
+    setMonthFilter('전체');
+    const t = setTimeout(() => {
+      document.getElementById(focusId)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+    return () => clearTimeout(t);
+  }, [focusId]);
 
   const visibleRecords = useMemo(
     () =>
@@ -78,7 +88,13 @@ export const MessagesPage: React.FC<MessagesPageProps> = ({ onCopy }) => {
       {/* Chronological Cool Messenger Original Screenshots */}
       <div className="space-y-6">
         {visibleRecords.map((rec, idx) => (
-          <article key={rec.id} id={rec.id} className="apple-card overflow-hidden">
+          <article
+            key={rec.id}
+            id={rec.id}
+            className={`apple-card overflow-hidden scroll-mt-16 ${
+              focusId === rec.id ? 'ring-2 ring-[#0071E3]' : ''
+            }`}
+          >
             <div className="p-6 pb-4 flex flex-col sm:flex-row sm:items-start justify-between gap-3">
               <div className="space-y-1.5">
                 <div className="flex flex-wrap items-center gap-2">

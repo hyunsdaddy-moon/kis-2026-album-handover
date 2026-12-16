@@ -277,7 +277,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
       </section>
 
       {/* 4.5. 2026 주무부서(9학년부) · 학년별 담당자 및 역할 구분 */}
-      <GradeRolesSection defaultExpandedTable={true} />
+      <GradeRolesSection defaultExpandedTable={false} />
 
       {/* 5. 2026 실제 자료 아카이브 4종 */}
       <section className="space-y-4">

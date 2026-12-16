@@ -1,13 +1,33 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { ChevronDown, Users, AlertTriangle } from 'lucide-react';
 import { FAQ_ITEMS, ROLES_MATRIX, type FaqCategory } from '../data/faq';
 import { GradeRolesSection } from '../components/GradeRolesSection';
 
 const FAQ_CATS: FaqCategory[] = ['전체', '일정·입찰', '촬영·편입생', '구입·징수', '검수·마무리'];
 
-export const FaqPage: React.FC = () => {
+interface FaqPageProps {
+  focusId?: string;
+}
+
+export const FaqPage: React.FC<FaqPageProps> = ({ focusId }) => {
   const [cat, setCat] = useState<FaqCategory>('전체');
   const visibleFaqs = cat === '전체' ? FAQ_ITEMS : FAQ_ITEMS.filter((f) => f.category === cat);
+
+  useEffect(() => {
+    if (!focusId) return;
+    setCat('전체');
+    const t = setTimeout(() => {
+      const targetId = focusId === 'grade-roles-2026' ? 'grade-roles-2026-heading' : focusId;
+      const el = document.getElementById(targetId);
+      if (el) {
+        if (el.tagName === 'DETAILS') {
+          (el as HTMLDetailsElement).open = true;
+        }
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }, 80);
+    return () => clearTimeout(t);
+  }, [focusId]);
 
   return (
     <div className="space-y-12 pb-12">
@@ -51,7 +71,14 @@ export const FaqPage: React.FC = () => {
 
         <div className="apple-card divide-y divide-black/8 overflow-hidden">
           {visibleFaqs.map((item) => (
-            <details key={item.id} className="apple-accordion group">
+            <details
+              key={item.id}
+              id={item.id}
+              open={focusId === item.id}
+              className={`apple-accordion group scroll-mt-16 ${
+                focusId === item.id ? 'bg-[#EEF6FF]/40' : ''
+              }`}
+            >
               <summary className="px-6 py-5 flex items-center justify-between gap-4 hover:bg-black/[0.015] transition-colors">
                 <div className="flex items-start sm:items-center gap-3">
                   <span className="text-[11.5px] font-semibold px-2.5 py-0.5 rounded-full bg-black/[0.05] text-[#6E6E73] shrink-0 mt-0.5 sm:mt-0">
