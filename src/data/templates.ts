@@ -265,6 +265,17 @@ export const DOCUMENT_BUNDLES: DocumentBundle[] = [
 export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
   {
     order: 1,
+    regNo: 'KISHCMC-중등-2025-488',
+    date: '2026.01.21.',
+    department: '중등9학년부',
+    folder: '일과운영관리',
+    title: '2026학년도 졸업앨범 제작 추진계획(안)',
+    pages: 4,
+    bundleId: 'bundle-01',
+    setLabel: 'SET 01',
+  },
+  {
+    order: 2,
     regNo: 'KISHCMC-중등-2026-9',
     date: '2026.03.02.',
     department: '중등9학년부',
@@ -275,7 +286,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 02',
   },
   {
-    order: 2,
+    order: 3,
     regNo: 'KISHCMC-중등-2026-10',
     date: '2026.03.02.',
     department: '중등9학년부',
@@ -286,7 +297,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 03',
   },
   {
-    order: 3,
+    order: 4,
     regNo: 'KISHCMC-중등-2026-29',
     date: '2026.03.09.',
     department: '중등9학년부',
@@ -297,7 +308,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 04',
   },
   {
-    order: 4,
+    order: 5,
     regNo: 'KISHCMC-중등-2026-50',
     date: '2026.03.13.',
     department: '중등9학년부',
@@ -308,7 +319,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 05',
   },
   {
-    order: 5,
+    order: 6,
     regNo: 'KISHCMC-중등-2026-65',
     date: '2026.03.17.',
     department: '중등9학년부',
@@ -319,7 +330,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 06',
   },
   {
-    order: 6,
+    order: 7,
     regNo: 'KISHCMC-중등-2026-122',
     date: '2026.04.07.',
     department: '중등9학년부',
@@ -330,7 +341,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 07',
   },
   {
-    order: 7,
+    order: 8,
     regNo: 'KISHCMC-중등-2026-152',
     date: '2026.04.22.',
     department: '중등9학년부',
@@ -341,7 +352,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 08',
   },
   {
-    order: 8,
+    order: 9,
     regNo: 'KISHCMC-중등-2026-453',
     date: '2026.11.13.',
     department: '중등9학년부',
@@ -352,7 +363,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     setLabel: 'SET 09',
   },
   {
-    order: 9,
+    order: 10,
     regNo: 'KISHCMC-중등-2026-486',
     date: '2026.11.30.',
     department: '중등9학년부',

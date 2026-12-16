@@ -128,10 +128,10 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
               <FileSpreadsheet className="w-3.5 h-3.5" /> 2026 문서등록대장 실제 기록
             </div>
             <h2 className="text-[19px] font-bold text-[#1D1D1F] tracking-[-0.015em]">
-              2026학년도 졸업앨범 기안 · 가정통신문 등록 목록 (총 12건)
+              2026학년도 졸업앨범 기안 · 가정통신문 등록 목록 (총 13건)
             </h2>
             <p className="text-[13px] text-[#6E6E73] mt-0.5">
-              2026 문서등록대장 중 졸업앨범 담당자(중등9학년부)가 실제 상신한 <strong className="text-[#1D1D1F]">내부결재 9건</strong>과 <strong className="text-[#1D1D1F]">가정통신문 3건</strong>입니다. 오른쪽 세트 버튼을 누르면 해당 서식으로 바로 이동합니다.
+              문서등록대장 중 졸업앨범 담당자(중등9학년부)가 실제 상신한 <strong className="text-[#1D1D1F]">내부결재 10건</strong>(2025학년도 말 학운위 기안 포함)과 <strong className="text-[#1D1D1F]">가정통신문 3건</strong>입니다. 오른쪽 세트 버튼을 누르면 해당 서식으로 바로 이동합니다.
             </p>
           </div>
           <button
@@ -149,7 +149,7 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
             <div className="space-y-2">
               <div className="flex items-center justify-between">
                 <h3 className="text-[14.5px] font-bold text-[#1D1D1F]">
-                  1. 문서등록대장 · 내부결재 (9건)
+                  1. 문서등록대장 · 내부결재 (10건)
                 </h3>
                 <span className="text-[12px] text-[#6E6E73]">담당부서: 중등9학년부 · 문서철: 일과운영관리</span>
               </div>
@@ -238,7 +238,7 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
             </div>
 
             <p className="text-[12.5px] text-[#6E6E73] bg-[#F5F5F7] rounded-xl px-4 py-2.5 leading-relaxed">
-              ※ 위 표는 2026학년도 문서등록대장(내부결재·가정통신문) 기준 실제 등록 기록입니다. 학운위 안건 상정 기안(2026.01.21, <span className="font-mono-num font-semibold text-[#1D1D1F]">KISHCMC-중등-2025-488</span>)은 2025학년도 대장 소속이며 아래 <button type="button" onClick={() => jumpToBundle('bundle-01')} className="underline font-semibold text-[#0071E3]">SET 01</button>에서, 학교보관용 품의·최종 검수조서는 <button type="button" onClick={() => jumpToBundle('bundle-11')} className="underline font-semibold text-[#0071E3]">SET 11</button>·<button type="button" onClick={() => jumpToBundle('bundle-12')} className="underline font-semibold text-[#0071E3]">SET 12</button>에서 바로 확인하실 수 있습니다.
+              ※ 위 표는 문서등록대장(내부결재·가정통신문) 기준 실제 등록 기록입니다. 01번(<span className="font-mono-num font-semibold text-[#1D1D1F]">KISHCMC-중등-2025-488</span>)은 2025학년도 말(2026.01.21.) 첫 기안분이며, 학교보관용 품의·최종 검수조서는 <button type="button" onClick={() => jumpToBundle('bundle-11')} className="underline font-semibold text-[#0071E3]">SET 11</button>·<button type="button" onClick={() => jumpToBundle('bundle-12')} className="underline font-semibold text-[#0071E3]">SET 12</button>에서 바로 확인하실 수 있습니다.
             </p>
           </div>
         )}
