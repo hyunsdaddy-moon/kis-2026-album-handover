@@ -110,7 +110,7 @@ export const App: React.FC = () => {
           <div>
             <strong className="text-[#1D1D1F]">2026 호치민시한국국제학교(KIS) 졸업앨범 인수인계서</strong> · 다음 담당자님을 위한 기록
           </div>
-          <div>교직원 전용 · 검색엔진 차단(noindex)</div>
+          <div>교직원 전용</div>
         </div>
       </footer>
 
