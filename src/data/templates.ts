@@ -28,6 +28,7 @@ export interface OfficialRegisterRow {
   pages: number;
   bundleId: string;
   setLabel: string;
+  note?: string;
 }
 
 export interface TemplateFile {
@@ -273,6 +274,7 @@ export const OFFICIAL_DRAFT_REGISTER: OfficialRegisterRow[] = [
     pages: 4,
     bundleId: 'bundle-01',
     setLabel: 'SET 01',
+    note: '2026년 학기 전 1월 21일 기안분 → 학기 개시 후 등록대장 담당자가 3월 2일로 옮겨 정리함',
   },
   {
     order: 2,

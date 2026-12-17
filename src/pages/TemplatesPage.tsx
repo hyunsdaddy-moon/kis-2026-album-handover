@@ -173,7 +173,14 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
                         <td className="py-2.5 px-2.5 font-mono-num text-[12.5px] font-semibold text-[#0051A3]">{row.regNo}</td>
                         <td className="py-2.5 px-2.5 font-mono-num text-[#3A3A3C]">{row.date}</td>
                         <td className="py-2.5 px-2.5 text-[#6E6E73]">{row.folder}</td>
-                        <td className="py-2.5 px-2.5 font-semibold text-[#1D1D1F]">{row.title}</td>
+                        <td className="py-2.5 px-2.5 font-semibold text-[#1D1D1F]">
+                          <div>{row.title}</div>
+                          {row.note && (
+                            <div className="text-[11.5px] font-medium text-[#BF4800] mt-0.5">
+                              ※ {row.note}
+                            </div>
+                          )}
+                        </td>
                         <td className="py-2.5 px-2.5 text-center font-mono-num text-[#6E6E73]">{row.pages}쪽</td>
                         <td className="py-2.5 px-2.5 text-right">
                           <button
@@ -219,7 +226,14 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
                         <td className="py-2.5 px-2.5 font-mono-num text-[12.5px] font-semibold text-[#1D8A4E]">{row.regNo}</td>
                         <td className="py-2.5 px-2.5 font-mono-num text-[#3A3A3C]">{row.date}</td>
                         <td className="py-2.5 px-2.5 text-[#6E6E73]">{row.department}</td>
-                        <td className="py-2.5 px-2.5 font-semibold text-[#1D1D1F]">{row.title}</td>
+                        <td className="py-2.5 px-2.5 font-semibold text-[#1D1D1F]">
+                          <div>{row.title}</div>
+                          {row.note && (
+                            <div className="text-[11.5px] font-medium text-[#BF4800] mt-0.5">
+                              ※ {row.note}
+                            </div>
+                          )}
+                        </td>
                         <td className="py-2.5 px-2.5 text-center font-mono-num text-[#6E6E73]">{row.pages}쪽</td>
                         <td className="py-2.5 px-2.5 text-right">
                           <button
@@ -238,7 +252,7 @@ export const TemplatesPage: React.FC<TemplatesPageProps> = ({ initialCategory, o
             </div>
 
             <p className="text-[12.5px] text-[#6E6E73] bg-[#F5F5F7] rounded-xl px-4 py-2.5 leading-relaxed">
-              ※ 위 표는 문서등록대장(내부결재·가정통신문) 기준 실제 등록 기록입니다. 01번(<span className="font-mono-num font-semibold text-[#1D1D1F]">KISHCMC-중등-2025-488</span>)은 2025학년도 말(2026.01.21.) 첫 기안분이며, 학교보관용 품의·최종 검수조서는 <button type="button" onClick={() => jumpToBundle('bundle-11')} className="underline font-semibold text-[#0071E3]">SET 11</button>·<button type="button" onClick={() => jumpToBundle('bundle-12')} className="underline font-semibold text-[#0071E3]">SET 12</button>에서 바로 확인하실 수 있습니다.
+              ※ 위 표는 문서등록대장(내부결재·가정통신문) 기준 실제 등록 기록입니다. 01번(<span className="font-mono-num font-semibold text-[#1D1D1F]">KISHCMC-중등-2025-488</span>)은 2026학년도 학기 시작 전인 <strong className="text-[#1D1D1F]">2026.01.21.</strong>에 먼저 기안한 문서이며, 새 학기 개시 이후 등록대장 담당자가 학기 이후 날짜(<strong className="text-[#1D1D1F]">2026.03.02.</strong>)로 등록대장을 옮겨 정리해 두었습니다. 학교보관용 품의·최종 검수조서는 <button type="button" onClick={() => jumpToBundle('bundle-11')} className="underline font-semibold text-[#0071E3]">SET 11</button>·<button type="button" onClick={() => jumpToBundle('bundle-12')} className="underline font-semibold text-[#0071E3]">SET 12</button>에서 바로 확인하실 수 있습니다.
             </p>
           </div>
         )}
