@@ -107,6 +107,14 @@ export const SearchModal: React.FC<SearchModalProps> = ({ open, onClose, onNavig
       route: 'faq',
       keywords: '주무부서 9학년부 사랑반 유치원 6학년 12학년 부장 담당자 역할 구분 비교표 김병관 문종배 권수연 박진성 이한영 유종현 유리라',
     });
+    list.push({
+      id: 'kakao-collab-rule',
+      category: 'FAQ',
+      title: '앨범 전용 단체 카카오톡방 투명 소통 · 협업 원칙',
+      subtitle: '부장·담당자·앨범 사장님이 한곳에서 투명하게 소통 → 오해 방지 및 무리한 개별 부탁 해소',
+      route: 'faq',
+      keywords: '카카오톡 단톡방 단체 카카오톡방 소통 원칙 협업 원칙 개별 부탁 오해 방지 프라이버시 투명 소통 오류 해결',
+    });
     FAQ_ITEMS.forEach((q) => {
       list.push({
         id: q.id,

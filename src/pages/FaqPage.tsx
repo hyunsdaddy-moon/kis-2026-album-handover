@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ChevronDown, Users, AlertTriangle } from 'lucide-react';
+import { ChevronDown, Users, AlertTriangle, MessageCircle, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { FAQ_ITEMS, ROLES_MATRIX, type FaqCategory } from '../data/faq';
 import { GradeRolesSection } from '../components/GradeRolesSection';
 
@@ -104,6 +104,96 @@ export const FaqPage: React.FC<FaqPageProps> = ({ focusId }) => {
 
       {/* 2026 주무부서(9학년부) · 학년별 담당자 및 역할 구분표 */}
       <GradeRolesSection defaultExpandedTable={true} />
+
+      {/* 앨범 전용 단체 카카오톡방 투명 소통 원칙 */}
+      <section id="kakao-collab-rule" className="space-y-4 scroll-mt-16" aria-labelledby="kakao-collab-heading">
+        <div className="apple-card p-6 sm:p-8 space-y-6">
+          <div className="flex flex-col lg:flex-row lg:items-start justify-between gap-4 pb-5 border-b border-black/8">
+            <div className="space-y-2">
+              <div className="inline-flex items-center gap-1.5 text-[12px] font-bold px-3 py-1 rounded-full bg-[#FFF6EB] text-[#8A3B00]">
+                <MessageCircle className="w-3.5 h-3.5 text-[#BF4800]" />
+                업무 혼선 방지 · 투명 소통 원칙 (2026 운영 경험)
+              </div>
+              <h2 id="kakao-collab-heading" className="text-[22px] sm:text-[25px] font-bold tracking-[-0.02em] text-[#1D1D1F]">
+                앨범 전용 단체 카카오톡방에서 모두가 투명하게 소통했습니다.
+              </h2>
+              <p className="text-[14.5px] text-[#3A3A3C] leading-relaxed max-w-[74ch]">
+                개인적으로 업무를 부탁하거나 개별 연락을 따로 주고받으면 전달 누락과 오해가 생기기 쉽습니다. 2026년에는{' '}
+                <strong className="font-semibold text-[#1D1D1F]">앨범 담당 부장 · 각 학년 앨범 담당자 · 앨범 사장님</strong>이 한 공간에서 투명하게 소통하는{' '}
+                <strong className="font-semibold text-[#1D1D1F]">앨범 전용 단체 카카오톡방</strong>을 협업 중심으로 운영했습니다.
+              </p>
+            </div>
+            <div className="flex flex-wrap gap-1.5 shrink-0">
+              {['앨범 담당 부장', '학년별 앨범 담당자', '앨범 사장님(업체)'].map((member) => (
+                <span
+                  key={member}
+                  className="px-3 py-1 rounded-full bg-[#F5F5F7] border border-black/6 text-[12.5px] font-semibold text-[#1D1D1F]"
+                >
+                  {member}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            {/* 핵심 소통 원칙 */}
+            <div className="rounded-2xl bg-[#FAFAFC] border border-black/6 p-5 space-y-3">
+              <div className="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#0051A3]">
+                <ShieldCheck className="w-4 h-4 text-[#0071E3]" />
+                핵심 운영 원칙
+              </div>
+              <ul className="space-y-2.5 text-[13.5px] text-[#3A3A3C] leading-relaxed">
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0071E3] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">단톡방 중심 일원화:</strong> 모든 업무 공유, 일정·시안 의사소통, 오류 확인 및 해결 과정을 앨범 전용 단체 카카오톡방에서 진행했습니다.
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0071E3] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">개별 부탁·사적 연락 지양:</strong> 개인 메시지로 따로 업무를 요청하거나 협의하면 다른 담당자가 상황을 알 수 없어 추후 혼선과 오해가 발생합니다.
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#0071E3] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">유일한 예외:</strong> 아주 민감한 프라이버시가 필요한 개인적인 사안에 한해서만 예외적으로 개별 소통했습니다.
+                  </span>
+                </li>
+              </ul>
+            </div>
+
+            {/* 기대 효과 */}
+            <div className="rounded-2xl bg-[#F6F9FF] border border-[#0071E3]/15 p-5 space-y-3">
+              <div className="inline-flex items-center gap-1.5 text-[13px] font-bold text-[#0051A3]">
+                <CheckCircle2 className="w-4 h-4 text-[#1D8A4E]" />
+                투명한 소통 공간의 기대 효과
+              </div>
+              <ul className="space-y-2.5 text-[13.5px] text-[#3A3A3C] leading-relaxed">
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#1D8A4E] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">업무 오해·전달 누락 해소:</strong> 부장·담당자·사장님이 같은 대화 기록을 함께 보므로 합의 내용과 진행 상황이 투명하게 남습니다.
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#1D8A4E] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">무리한 개별 부탁 자연 소멸:</strong> 모두가 함께 보는 공식 업무 공간에서는 일방적이거나 무리한 개별 요청도 자연스럽게 사라집니다.
+                  </span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#1D8A4E] shrink-0 mt-[8px]" />
+                  <span>
+                    <strong className="font-semibold text-[#1D1D1F]">신속한 오류 확인 및 해결:</strong> 촬영·편집·검수 중 발견된 오류를 즉석에서 공유하고 바로 조율해 처리 속도가 빨라집니다.
+                  </span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Role Matrix (No personal names — evergreen by role) */}
       <section className="space-y-4">
