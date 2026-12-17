@@ -286,8 +286,8 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
 
           <section className="space-y-4">
             <h3 className="text-[22px] font-bold tracking-[-0.02em]">
-              <span className="text-[#1D1D1F]">2026년 1차 시안 실제 치명적 오류 TOP 5.</span>{' '}
-              <span className="text-[#6E6E73]">내년엔 이 5가지부터 먼저 잡으세요.</span>
+              <span className="text-[#1D1D1F]">2026년 1차 시안 실제 주요 오류 TOP 3.</span>{' '}
+              <span className="text-[#6E6E73]">내년엔 이 3가지부터 먼저 확인해 보세요.</span>
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               {FATAL_ERRORS_TOP5.map((err, i) => (
