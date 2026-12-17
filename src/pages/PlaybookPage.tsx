@@ -197,7 +197,7 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
         <section className="space-y-4">
           <h3 className="text-[22px] font-bold tracking-[-0.02em]">
             <span className="text-[#1D1D1F]">2026 표지 색상 추천 세트.</span>{' '}
-            <span className="text-[#6E6E73]">학년이 올라갈수록 짙어지는 톤 + 무광 금박 통일.</span>
+            <span className="text-[#6E6E73]">학년이 올라갈수록 짙어지는 톤 + 무광 은박 통일.</span>
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {COVER_SWATCHES.map((sw) => (
@@ -221,7 +221,7 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
                     </div>
                   )}
                 </div>
-                <div className="pt-3 border-t border-black/6 text-[12px] font-semibold text-[#A66E1F]">
+                <div className="pt-3 border-t border-black/6 text-[12px] font-semibold text-[#4B5563]">
                   마감: 무광 레더 · {sw.foil}
                 </div>
               </div>
