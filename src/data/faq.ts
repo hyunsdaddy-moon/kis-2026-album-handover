@@ -197,9 +197,9 @@ export const GRADE_TEAM_2026: GradeTeam2026[] = [
     schoolLevel: '중등 9학년부',
     badge: '2026 주무부서',
     isLead: true,
-    headTitle: '9학년 부장',
+    headTitle: '주무 총괄 · 9학년 부장',
     headName: '김병관',
-    managerTitle: '주무 총괄 · 9학년 담당(간사)',
+    managerTitle: '9학년 담당(간사)',
     managerName: '문종배',
     summary: '4개 학교급 전체 행정·기안·입찰·계약·징수·품의·검수·백업 총괄 + 9학년 자체 촬영·검수 운영',
     highlights: [

@@ -73,7 +73,7 @@ export const GradeRolesSection: React.FC<GradeRolesSectionProps> = ({
                     <span className={team.isLead ? 'text-[#D1D1D6]' : 'text-[#6E6E73]'}>
                       {team.headTitle}
                     </span>
-                    <span className={`font-bold ${team.isLead ? 'text-white' : 'text-[#1D1D1F]'}`}>
+                    <span className={`font-bold whitespace-nowrap shrink-0 ${team.isLead ? 'text-white' : 'text-[#1D1D1F]'}`}>
                       {team.headName} 선생님
                     </span>
                   </div>
@@ -83,7 +83,7 @@ export const GradeRolesSection: React.FC<GradeRolesSectionProps> = ({
                     {team.managerTitle}
                   </span>
                   <span
-                    className={`font-bold ${
+                    className={`font-bold whitespace-nowrap shrink-0 ${
                       team.isLead ? 'text-[#64D2FF]' : 'text-[#0071E3]'
                     }`}
                   >
@@ -163,7 +163,7 @@ export const GradeRolesSection: React.FC<GradeRolesSectionProps> = ({
                   <th className="py-3 px-3 w-[31%] text-[#0051A3] bg-[#EEF6FF]/60 rounded-tl-xl">
                     주무부서 · 중등 9학년부<br />
                     <span className="font-normal text-[11.5px] text-[#3A3A3C]">
-                      김병관 부장 · 문종배 담당 (총괄 + 9학년)
+                      김병관 부장(주무 총괄) · 문종배 담당(간사)
                     </span>
                   </th>
                   <th className="py-3 px-3 w-[19%] text-[#1D1D1F]">
