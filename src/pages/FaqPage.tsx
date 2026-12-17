@@ -180,7 +180,7 @@ export const FaqPage: React.FC<FaqPageProps> = ({ focusId }) => {
                 <li className="flex items-start gap-2">
                   <span className="w-1.5 h-1.5 rounded-full bg-[#1D8A4E] shrink-0 mt-[8px]" />
                   <span>
-                    <strong className="font-semibold text-[#1D1D1F]">무리한 개별 부탁 자연 소멸:</strong> 모두가 함께 보는 공식 업무 공간에서는 일방적이거나 무리한 개별 요청도 자연스럽게 사라집니다.
+                    <strong className="font-semibold text-[#1D1D1F]">혼선을 유발시킬 수 있는 개별 부탁 감소:</strong> 모두가 함께 보는 공식 업무 공간에서는 혼선을 유발시킬 수 있는 개별 부탁도 자연스럽게 줄어듭니다.
                   </span>
                 </li>
                 <li className="flex items-start gap-2">

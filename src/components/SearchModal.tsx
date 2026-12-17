@@ -111,7 +111,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ open, onClose, onNavig
       id: 'kakao-collab-rule',
       category: 'FAQ',
       title: '앨범 전용 단체 카카오톡방 투명 소통 · 협업 원칙',
-      subtitle: '부장·담당자·앨범 사장님이 한곳에서 투명하게 소통 → 오해 방지 및 무리한 개별 부탁 해소',
+      subtitle: '부장·담당자·앨범 사장님이 한곳에서 투명하게 소통 → 오해 방지 및 혼선을 유발시킬 수 있는 개별 부탁 해소',
       route: 'faq',
       keywords: '카카오톡 단톡방 단체 카카오톡방 소통 원칙 협업 원칙 개별 부탁 오해 방지 프라이버시 투명 소통 오류 해결',
     });
