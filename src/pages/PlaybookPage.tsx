@@ -215,6 +215,11 @@ export const PlaybookPage: React.FC<PlaybookPageProps> = ({ initialTabId }) => {
                     </div>
                   </div>
                   <p className="text-[13.5px] text-[#6E6E73] leading-relaxed">{sw.reason}</p>
+                  {sw.actualNote && (
+                    <div className="mt-3 rounded-xl bg-[#FFF8EC] border border-[#E69A00]/25 px-3 py-2.5 text-[12.5px] leading-relaxed text-[#7C4A03]">
+                      <span className="font-bold">※ 2026 실제 변경:</span> {sw.actualNote}
+                    </div>
+                  )}
                 </div>
                 <div className="pt-3 border-t border-black/6 text-[12px] font-semibold text-[#A66E1F]">
                   마감: 무광 레더 · {sw.foil}
